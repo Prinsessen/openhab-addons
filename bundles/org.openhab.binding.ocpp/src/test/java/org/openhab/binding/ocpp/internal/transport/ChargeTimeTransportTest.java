@@ -206,8 +206,6 @@ class ChargeTimeTransportTest {
 
     @Test
     void aQueuedOcpp16SecurityEventIsConfirmed() throws Exception {
-        // EN+/Evon chargers resend SecurityEventNotification (the 1.6 security whitepaper) from their queue at
-        // every reconnect; answered NotImplemented, the queue never empties and every reconnect logs ERRORs.
         CountDownLatch opened = new CountDownLatch(1);
         CountDownLatch answered = new CountDownLatch(1);
         AtomicReference<@Nullable String> answer = new AtomicReference<>();

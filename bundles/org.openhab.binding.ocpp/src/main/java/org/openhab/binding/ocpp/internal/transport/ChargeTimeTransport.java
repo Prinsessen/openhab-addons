@@ -124,7 +124,6 @@ public class ChargeTimeTransport implements OcppTransport {
         featureRepository.addFeatureProfile(ProtocolVersion.OCPP1_6, new ServerSmartChargingProfile());
         featureRepository.addFeatureProfile(ProtocolVersion.OCPP1_6, new ServerRemoteTriggerProfile());
         featureRepository.addFeatureProfile(ProtocolVersion.OCPP1_6, new ServerLocalAuthListProfile());
-        // the 1.6 security extension: chargers that queue SecurityEventNotification resend it at every reconnect
         featureRepository.addFeatureProfile(ProtocolVersion.OCPP1_6,
                 new ServerSecurityExtProfile(new InboundSecurityExtHandler()));
         featureRepository.getFeatureRepository(ProtocolVersion.OCPP1_6)

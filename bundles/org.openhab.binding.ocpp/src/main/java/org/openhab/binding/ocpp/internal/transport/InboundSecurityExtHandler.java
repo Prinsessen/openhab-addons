@@ -46,7 +46,7 @@ public class InboundSecurityExtHandler implements ServerSecurityExtEventHandler 
     @NonNullByDefault({})
     public SecurityEventNotificationConfirmation handleSecurityEventNotificationRequest(UUID sessionIndex,
             SecurityEventNotificationRequest request) {
-        logger.info("Security event from session {}: {} at {} ({})", sessionIndex, request.getType(),
+        logger.debug("Security event from session {}: {} at {} ({})", sessionIndex, request.getType(),
                 request.getTimestamp(), request.getTechInfo());
         return new SecurityEventNotificationConfirmation();
     }
